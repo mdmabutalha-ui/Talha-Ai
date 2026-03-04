@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: talha-ai-bot
+    env: python
+    buildCommand: ""
+    startCommand: python bot.py
